@@ -3,8 +3,8 @@
 ## 機体（ハードウェア）の概要
 
 PiAvatar 機体は、
-* 小型コンピュータ（Pi Zero）
-* カメラ（Pi Camera）
+* 小型コンピュータ（Raspberry Pi Zero）
+* カメラ（Raspberry Pi Camera）
 * 無線LAN 子機
 * 拡張ボード
 * 機体ベースおよび駆動部
