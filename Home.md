@@ -23,5 +23,10 @@ PiAvatar 機体は、
 * AccelGraph.m (MATLAB System object ファイル）
 
 から構成されます。なお、本稿で紹介するプログラムはMATLAB R2017b 上で動作を確認しました。
-オプションとして、Image Processing Toolbox, Computer Vision System Toolbox,
-Simulink を用意することをお薦めします。
+オプションとして、
+
+* Image Processing Toolbox
+* Computer Vision System Toolbox
+* Simulink
+
+を用意することをお薦めします。
