@@ -29,7 +29,7 @@ MATLAB R2017a にて動作を確認しました。
 1. ホストPC 上でMATLAB を起動
 1. サポートパッケージのインストール
    *  コマンドウィンドウから以下のコマンドを実行
-         >> supportPackageInstaller
+          >> supportPackageInstaller
 1. アクションの選択：インターネットからインストール
 1. サポートパッケージ対象を選択：Raspberry Pi
 1. 以下のサポートパッケージをインストールに設定（xx.x.xはバージョン番号）
