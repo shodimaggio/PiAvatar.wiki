@@ -31,7 +31,7 @@ MATLAB R2017a にて動作を確認しました。
 
 コマンドウィンドウから以下のコマンドを実行
 
- >> supportPackageInstaller
+    >> supportPackageInstaller
 
 1. アクションの選択：インターネットからインストール
 1. サポートパッケージ対象を選択：Raspberry Pi
@@ -58,23 +58,23 @@ Pi Zero Firrmware のセットアップ仕上げ
 実行後、セットアップが上手くできているか確かめるために、ホストPC 上MATLAB の
 コマンドウィンドウ上で
 
- >> mypi = raspi('xxx.xxx.xxx.xxx','pi','raspberry')
+    >> mypi = raspi('xxx.xxx.xxx.xxx','pi','raspberry')
 
 を実行してください。\xxx.xxx.xxx.xxx" 部分は実際のPi Zero のIP アドレスを指定します。第2、第3 引数はそれぞれPi Zero 上のID とPassword です。実行後、ツールのインストールが開始されます。気長に待ちます。
 
 長いメッセージの最後に、
 
- mypi =
- raspi のプロパティ:
- DeviceAddress: xxx.xxx.xxx.xxx
- Port: 18730
- BoardName: Raspberry Pi Model B+
- AvailableLEDs: {'led0'}
- AvailableDigitalPins: [4,5,6,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27]
- AvailableSPIChannels: {'CE0','CE1'}
- AvailableI2CBuses: {'i2c-1'}
- AvailableWebcams: {}
- I2CBusSpeed: 0
- Supported peripherals
+> mypi =
+> raspi のプロパティ:
+> DeviceAddress: xxx.xxx.xxx.xxx
+> Port: 18730
+> BoardName: Raspberry Pi Model B+
+> AvailableLEDs: {'led0'}
+> AvailableDigitalPins: [4,5,6,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27]
+> AvailableSPIChannels: {'CE0','CE1'}
+> AvailableI2CBuses: {'i2c-1'}
+> AvailableWebcams: {}
+> I2CBusSpeed: 0
+> Supported peripherals
 
 のように表示されれば成功です。Pi Zero は、\Model B+" と認識されるようです。
