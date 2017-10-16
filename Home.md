@@ -15,14 +15,15 @@ PiAvatar 機体は、
 
 ## アプリ（ソフトウェア）の概要
 
-うアプリケーション・ソフト（以下、PiAvatar アプリ）の画面のキャプチャ写真を図7 に示します。PiAvatar アプリは、
+//アプリケーション・ソフト（以下、PiAvatar アプリ）の画面のキャプチャ写真を図7 に示します。
+PiAvatar アプリは、
 
 * PiAvatarApp.fig（GUIDE で作成したレイアウトファイル）
 * PiAvatarApp.m （GUIDE が生成したコードファイル)
 * PiAvatar.m (MATLAB System object ファイル）
 * AccelGraph.m (MATLAB System object ファイル）
 
-から構成されます。なお、本稿で紹介するプログラムはMATLAB R2017b 上で動作を確認しました。
+から構成されます。なお、本稿で紹介するプログラムはMATLAB R2017a 上で動作を確認しました。
 オプションとして、
 
 * Image Processing Toolbox
