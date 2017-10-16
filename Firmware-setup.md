@@ -1,11 +1,6 @@
 # MATLAB/Simulink 用PiZero のセットアップ
 
-まずは、MATLAB/Simulink からPi Zero を利用できるようにシステムのセットアップをしましょう。なお、MATLAB R2016a ではPi Zero を正式にサポートしていません。
-
-MATLAB R2016a ではRaspbian Wheezy をベースとしたrmware を配布しています。一方、Wheezy ではPi Zero 上でUSB 無線LAN 子機のドライバ(rt2800usb) がロードされない問題があります。
-
-今年5 月リリースのRaspbian Jessie ならばこの問題がない上に、USB
-ホストケーブルを経由して各種の設定ができます。そこで、今回はRaspbian Jessie をベースにrmware のセットアップを行います。
+まずは、MATLAB/Simulink からPi Zero を利用できるようにシステムのセットアップをしましょう。なお、MATLAB R2017b までPi Zero を正式にサポートしていません。
 
 ### Pi Zero rmware セットアップで必要なもの
 
