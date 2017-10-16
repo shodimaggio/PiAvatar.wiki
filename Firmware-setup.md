@@ -8,13 +8,14 @@ MATLAB/Simulink とPi Zero のセットアップに必要なものは以下の�
 
 * Pi Zero V1.3 
 * ホストPC（64-bit Microsoft Windows もしくは64-bit Mac OS X）
-* MATLAB/Simulink（今回は、R2016a を利用）
+* MATLAB/Simulink（今回は、R2017a を利用）
 * USB ホストケーブル（電源用）
 * USB 無線LAN 子機（Wi-Fi が利用できる環境）
 * Raspbian Jessie を導入した4GB 以上のmicroSD カード
 
-Raspbian Jessie は、Wi-Fi 接続設定が完了しているものとします。付録A の補足説明をご
-参照ください。なお、PiAvatar 機体製作に必要なものは後ほど改めて表にまとめます。
+Raspbian Jessie は、Wi-Fi 接続設定が完了しているものとします。
+<!-- 付録A の補足説明をご
+参照ください。なお、PiAvatar 機体製作に必要なものは後ほど改めて表にまとめます。-->
 
 ## Pi Zero rmware セットアップの手順
 以下では、MATLAB/Simulink へのRaspberry Pi ハードウェアサポートパッケージのインストール方法と同パッケージから制御するためのPi Zero の設定方法を解説します。
