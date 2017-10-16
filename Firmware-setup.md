@@ -63,17 +63,17 @@ Pi Zero Firrmware のセットアップ仕上げ
 
 長いメッセージの最後に、
 
-> mypi =
-> raspi のプロパティ:
-> DeviceAddress: xxx.xxx.xxx.xxx
-> Port: 18730
-> BoardName: Raspberry Pi Model B+
-> AvailableLEDs: {'led0'}
-> AvailableDigitalPins: [4,5,6,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27]
-> AvailableSPIChannels: {'CE0','CE1'}
-> AvailableI2CBuses: {'i2c-1'}
-> AvailableWebcams: {}
-> I2CBusSpeed: 0
-> Supported peripherals
+    mypi =
+    raspi のプロパティ:
+    DeviceAddress: xxx.xxx.xxx.xxx
+    Port: 18730
+    BoardName: Raspberry Pi Model B+
+    AvailableLEDs: {'led0'}
+    AvailableDigitalPins: [4,5,6,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27]
+    AvailableSPIChannels: {'CE0','CE1'}
+    AvailableI2CBuses: {'i2c-1'}
+    AvailableWebcams: {}
+    I2CBusSpeed: 0
+    Supported peripherals
 
 のように表示されれば成功です。Pi Zero は、\Model B+" と認識されるようです。
