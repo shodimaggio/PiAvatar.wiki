@@ -28,15 +28,13 @@ MATLAB R2017a にて動作を確認しました。
 
 1. ホストPC 上でMATLAB を起動
 1. サポートパッケージのインストール
-コマンドウィンドウから以下のコマンドを実行
-
-    >> supportPackageInstaller
-
+    コマンドウィンドウから以下のコマンドを実行
+        >> supportPackageInstaller
 1. アクションの選択：インターネットからインストール
 1. サポートパッケージ対象を選択：Raspberry Pi
 1. 以下のサポートパッケージをインストールに設定（xx.x.xはバージョン番号）
-* MATLAB Support Package for Raspberry Pi Hardware Ver xx.x.x
-* Simulink Support Package for Raspberry Pi Hardwawre Ver xx.x.x
+    * MATLAB Support Package for Raspberry Pi Hardware Ver xx.x.x
+    * Simulink Support Package for Raspberry Pi Hardwawre Ver xx.x.x
 1. MathWorks アカウントへのログイン
 1. ライセンス契約事項を確認し「承諾」
 1. インストーラの指示に従い「インストール」開始
