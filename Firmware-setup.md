@@ -1,4 +1,5 @@
-# MATLAB/Simulink 用 Raspberry Pi Zero/Zero W のセットアップ
+# MATLAB/Simulink 用
+# Raspberry Pi Zero/Zero W のセットアップ
 
 まずは、MATLAB/Simulink からRasppbery Pi Zero/Zero W (以下、Pi Zero）を利用できるようにシステムのセットアップをしましょう。なお、MATLAB R2017b までPi Zero を正式にサポートしていません。
 
