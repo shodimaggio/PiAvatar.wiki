@@ -1,1 +1,1 @@
-[PiAvatar](issues/PiAvatar)
+[PiAvatar Code](https://github.com/shodimaggio/PiAvatar)
