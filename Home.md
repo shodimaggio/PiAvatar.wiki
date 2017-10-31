@@ -53,3 +53,7 @@ Raspberry Pi Zero/Zero WのWi-Fi設定等については以下を参考にして
 MATLAB/Simulink 用のファームウェアセットアップについては以下の記事を参考にしてください。ただし、ROS Kineticインストールについては記載されていません。
 
 - 村松正吾：「20cm以下の床下をらくらく点検!　 Piカメラ偵察ローバ」，トランジスタ技術，pp.49-66，2016年12月，CQ出版社
+
+ROS Kinetic のインストールについては以下のサイトの Generic (pip)を参照してください。
+
+- [Kinetic/Installation](http://wiki.ros.org/kinetic/Installation/Source)
