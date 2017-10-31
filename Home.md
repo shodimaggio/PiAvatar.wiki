@@ -41,7 +41,7 @@ PiAvatar アプリは、
 
 コードについては以下の記事を参考にしてください。
 
-- 20cm以下の床下をらくらく点検!　 Piカメラ偵察ローバ，村松 正吾，CQ出版社，トランジスタ技術，Vol.53，No.12， pp.49-66，2016年12月
+* 20cm以下の床下をらくらく点検!　 Piカメラ偵察ローバ，村松 正吾，CQ出版社，トランジスタ技術，Vol.53，No.12， pp.49-66，2016年12月
 
 
 ## Raspberry Pi Zero/Zero W ファームウェアセットアップ
@@ -55,8 +55,7 @@ PiAvatar アプリは、
 1. Raspbian (Jessie-lite)イメージをmicroSDに書込み
 1. SSH有効化，Wi-Fi接続，Camera, SPI, I2C有効化
 1. パッケージインストール(apt-get install)
-    libsdl1.2-dev alsa-utils espeak i2c-tools libi2c-dev
-    ssmtp ntpdate git-core v4l-utils cmake sense-hat
+    * libsdl1.2-dev alsa-utils espeak i2c-tools libi2c-dev ssmtp ntpdate git-core v4l-utils cmake sense-hat
 1. DNS逆引き無効化
 1. WiringPi, PIGPIO，ROS Kineticをインストール
 
