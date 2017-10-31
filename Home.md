@@ -46,6 +46,20 @@ PiAvatar アプリは、
 
 ## Raspberry Pi Zero/Zero W ファームウェアセットアップ
 
+### セットアップ手順概要
+1 MATLAB(R2017a/b)ハードウェアサポートパッケージセットアップ 
+1 インストーラーを起動　“≫ supportPackageInstaller”
+1 Raspberry Pi を選択（MATLAB/Simulink）
+1 ファームウェア更新の手前で作業をキャンセル
+1 Raspberry Pi Zero/Zero W ファームウェアセットアップ
+1 Raspbian (Jessie-lite)イメージをmicroSDに書込み
+1 SSH有効化，Wi-Fi接続，Camera, SPI, I2C有効化　［参考資料1］
+1 パッケージインストール(apt-get install)
+    libsdl1.2-dev alsa-utils espeak i2c-tools libi2c-devssmtp ntpdate git-core v4l-utils cmake sense-hat
+1 DNS逆引き無効化
+1 WiringPi, PIGPIO，ROS Kineticをインストール
+
+### 参考資料
 Raspberry Pi Zero/Zero WのWi-Fi設定等については以下を参考にしてください。
 
 - 三ツ木祐介：○得特集１「IoTの切り札！小型1000円Wi-Fiラズパイ上陸」インタフェース  pp.107-112, 2017年10月， CQ出版
