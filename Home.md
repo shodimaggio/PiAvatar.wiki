@@ -19,7 +19,6 @@ PiAvatar 機体は、
 アプリケーション・ソフト（以下、PiAvatar アプリ）の画面のキャプチャ写真を図7 に示します。
 -->
 
-
 PiAvatar アプリは、
 
 * PiAvatarApp.fig（GUIDE で作成したレイアウトファイル）
