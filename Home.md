@@ -53,9 +53,10 @@ PiAvatar アプリは、
 1. ファームウェア更新の手前で作業をキャンセル
 1. Raspberry Pi Zero/Zero W ファームウェアセットアップ
 1. Raspbian (Jessie-lite)イメージをmicroSDに書込み
-1. SSH有効化，Wi-Fi接続，Camera, SPI, I2C有効化　［参考資料1］
+1. SSH有効化，Wi-Fi接続，Camera, SPI, I2C有効化
 1. パッケージインストール(apt-get install)
-    libsdl1.2-dev alsa-utils espeak i2c-tools libi2c-devssmtp ntpdate git-core v4l-utils cmake sense-hat
+    libsdl1.2-dev alsa-utils espeak i2c-tools libi2c-dev
+    ssmtp ntpdate git-core v4l-utils cmake sense-hat
 1. DNS逆引き無効化
 1. WiringPi, PIGPIO，ROS Kineticをインストール
 
