@@ -51,7 +51,7 @@ PiAvatar アプリは、
 ### セットアップ手順概要
 1. MATLAB(R2017a/b)ハードウェアサポートパッケージセットアップ 
 1. インストーラーを起動
-    ≫ supportPackageInstaller”
+    * ≫ supportPackageInstaller”
 1. Raspberry Pi を選択（MATLAB/Simulink）
 1. ファームウェア更新の手前で作業をキャンセル
 1. Raspberry Pi Zero/Zero W ファームウェアセットアップ
