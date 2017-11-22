@@ -54,7 +54,7 @@ PiAvatar アプリは、
 1. Raspberry Pi を選択（MATLAB/Simulink）
 1. ファームウェア更新の手前で作業をキャンセル
 
-### Raspberry Pi Zero/Zero W ファームウェアセットアップ手順
+### ファームウェアセットアップ手順
 1. Raspbian イメージの準備
     * Raspbian ([Jessie-lite](http://ftp.jaist.ac.jp/pub/raspberrypi/raspbian_lite/images/raspbian_lite-2017-07-05/))イメージをmicroSDに書込み
     * [Raspbian Installation Guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
