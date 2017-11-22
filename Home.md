@@ -115,6 +115,9 @@ PiAvatar アプリは、
    * catkin ワークスペースの作成
         * `$ mkdir ~/ros_catkin_ws`
         * `$ cd ~/ros_catkin_ws`
+   * ROSのインストール(Bare Bones)
+        * `$ rosinstall_generator ros_comm --rosdistro kinetic --deps --wet-only --tar > kinetic-ros_comm-wet.rosinstall`
+        * `$ wstool init -j8 src kinetic-ros_comm-wet.rosinstall`
 
 ### 参考資料
 Raspberry Pi Zero/Zero WのWi-Fi設定等については以下を参考にしてください。
