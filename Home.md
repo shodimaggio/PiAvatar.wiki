@@ -108,6 +108,13 @@ PiAvatar アプリは、
     * `$ sudo apt-get install pigpio`
 1. [ROS](http://wiki.ros.org/kinetic/Installation/Source
 ) Kineticをインストール
+    * Generic (pip)の手順をフォロー
+        * `$ sudo pip install -U rosdep rosinstall_generator wstool rosinstall`
+        * `$ sudo rosdep init`
+        * `$ rosdep update`
+   * catkin ワークスペースの作成
+        * `$ mkdir ~/ros_catkin_ws`
+        * `$ cd ~/ros_catkin_ws`
 
 ### 参考資料
 Raspberry Pi Zero/Zero WのWi-Fi設定等については以下を参考にしてください。
