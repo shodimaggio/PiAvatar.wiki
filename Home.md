@@ -56,13 +56,13 @@ PiAvatar アプリは、
 1. Raspberry Pi Zero/Zero W ファームウェアセットアップ
     * Raspbian ([Jessie-lite](http://ftp.jaist.ac.jp/pub/raspberrypi/raspbian_lite/images/raspbian_lite-2017-07-05/))イメージをmicroSDに書込み
 1. SSH有効化
-     $ sudo touch /boot/ssh
+    $ sudo touch /boot/ssh
 1. Wi-Fi接続
-     $ cd /etc/wpa_supplicant
-     $ sudo chmod 666 wpa_supplicant.conf
-     $ sudo wpa_passphrase \
-     [SSID] [Passphrase] >> wpa_supplicant.conf
-     $ sudo chmod 600 wpa_supplicant.conf
+    $ cd /etc/wpa_supplicant
+    $ sudo chmod 666 wpa_supplicant.conf
+    $ sudo wpa_passphrase \
+    [SSID] [Passphrase] >> wpa_supplicant.conf
+    $ sudo chmod 600 wpa_supplicant.conf
 1. Camera, SPI, I2C有効化
 1. パッケージインストール(apt-get install)
     * libsdl1.2-dev alsa-utils espeak i2c-tools libi2c-dev ssmtp ntpdate git-core v4l-utils cmake sense-hat
