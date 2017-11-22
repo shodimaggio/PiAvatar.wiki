@@ -86,22 +86,22 @@ PiAvatar アプリは、
     * `$ echo -e "\\ni2c-bcm2708\\ni2c-dev" | sudo tee -a /etc/modules`
     * `$ echo -e "\\nbcm2835-v4l2\\ni2c-dev" | sudo tee -a /etc/modules`
 1. WiringPiをインストール
-    * `$ sudo mkdir -p /opt/wiringPi
-    * `$ sudo chown pi /opt/wiringPi
-    * `$ git clone git://git.drogon.net/wiringPi /opt/wiringPi
-    * `$ cd /opt/wiringPi; git pull origin
-    * `$ cd /opt/wiringPi; ./build
-    * `$ sudo chown root /opt/wiringPi
-    * `$ git clone --recursive https://github.com/neuralpi/WiringPi-Python.git
-    * `$ cd WiringPi-Python/WiringPi
-    * `$ wget https://raw.githubusercontent.com/neuralassembly/raspi/master/wp-pwm-warning.patch
-    * `$ patch -p2 -i wp-pwm-warning.patch
-    * `$ sudo ./build
-    * `$ cd ..
-    * `$ sudo apt-get install swig python-pip python3-pip
-    * `$ swig2.0 -python wiringpi.i
-    * `$ sudo python setup.py install
-    * `$ sudo python3 setup.py install
+    * `$ sudo mkdir -p /opt/wiringPi`
+    * `$ sudo chown pi /opt/wiringPi`
+    * `$ git clone git://git.drogon.net/wiringPi /opt/wiringPi`
+    * `$ cd /opt/wiringPi; git pull origin`
+    * `$ cd /opt/wiringPi; ./build`
+    * `$ sudo chown root /opt/wiringPi`
+    * `$ git clone --recursive https://github.com/neuralpi/WiringPi-Python.git`
+    * `$ cd WiringPi-Python/WiringPi`
+    * `$ wget https://raw.githubusercontent.com/neuralassembly/raspi/master/wp-pwm-warning.patch`
+    * `$ patch -p2 -i wp-pwm-warning.patch`
+    * `$ sudo ./build`
+    * `$ cd ..`
+    * `$ sudo apt-get install swig python-pip python3-pip`
+    * `$ swig2.0 -python wiringpi.i`
+    * `$ sudo python setup.py install`
+    * `$ sudo python3 setup.py install`
 1. PIGPIO，ROS Kineticをインストール
 
 ### 参考資料
