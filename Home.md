@@ -115,7 +115,7 @@ PiAvatar アプリは、
    * catkin ワークスペースの作成
         * `$ mkdir ~/ros_catkin_ws`
         * `$ cd ~/ros_catkin_ws`
-   * ROSのインストール(Bare Bones)
+   * ROS-Comm(Bare Bones)の設定
         * `$ rosinstall_generator ros_comm --rosdistro kinetic --deps --wet-only --tar > kinetic-ros_comm-wet.rosinstall`
         * `$ wstool init -j8 src kinetic-ros_comm-wet.rosinstall`
 
