@@ -87,7 +87,7 @@ PiAvatar アプリは、
     * `$ sudo mv /home/pi/sshd_config.new /etc/ssh/sshd_config`
     * `$ echo -e "\\ni2c-bcm2708\\ni2c-dev" | sudo tee -a /etc/modules`
     * `$ echo -e "\\nbcm2835-v4l2\\ni2c-dev" | sudo tee -a /etc/modules`
-1. [WiringPi](http://wiringpi.com/)をインストール([※カーネル4.9系問題](https://qiita.com/jollyjoester/items/ba59e5d43e28b701f120))
+1. [WiringPi](http://wiringpi.com/)をインストール([※カーネル4.9系問題](https://github.com/WiringPi/WiringPi-Python/issues/47#issuecomment-310906969))
     * `$ sudo mkdir -p /opt/wiringPi`
     * `$ sudo chown pi /opt/wiringPi`
     * `$ git clone git://git.drogon.net/wiringPi /opt/wiringPi`
