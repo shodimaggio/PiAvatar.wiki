@@ -103,6 +103,7 @@ PiAvatar アプリは、
     * `$ sudo python setup.py install`
     * `$ sudo python3 setup.py install`
 1. [PIGPIO](http://abyz.me.uk/rpi/pigpio/index.html)をインストール
+    * `$ sudo apt-get install pigpio`
 1. ROS Kineticをインストール
 
 ### 参考資料
