@@ -123,7 +123,9 @@ PiAvatar アプリは、
     * catkin_make_isolated の呼出し
         * `./src/catkin/bin/catkin_make_isolated  --install-space /opt/ros/kinetic --install -DCMAKE_BUILD_TYPE=Release
 `
-    * 
+    * 設定の反映
+        * `$ source /opt/ros/kinetic/setup.bash`
+
 ### 参考資料
 Raspberry Pi Zero/Zero WのWi-Fi設定等については以下を参考にしてください。
 
