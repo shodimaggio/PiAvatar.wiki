@@ -104,7 +104,8 @@ PiAvatar アプリは、
     * `$ sudo python3 setup.py install`
 1. [PIGPIO](http://abyz.me.uk/rpi/pigpio/index.html)をインストール
     * `$ sudo apt-get install pigpio`
-1. ROS Kineticをインストール
+1. [ROS](http://wiki.ros.org/kinetic/Installation/Source
+) Kineticをインストール
 
 ### 参考資料
 Raspberry Pi Zero/Zero WのWi-Fi設定等については以下を参考にしてください。
