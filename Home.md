@@ -64,6 +64,12 @@ PiAvatar アプリは、
     * `[SSID] [Passphrase] >> wpa_supplicant.conf`
     * `$ sudo chmod 600 wpa_supplicant.conf`
 1. Camera, SPI, I2C有効化
+    * `sudo raspi-config`
+    * 5 Interfacing Options
+        * P1 Camera
+        * P4 SPI
+        * P5 I2C
+    * reboot
 1. パッケージインストール(apt-get install)
     * libsdl1.2-dev alsa-utils espeak i2c-tools libi2c-dev ssmtp ntpdate git-core v4l-utils cmake sense-hat
 1. DNS逆引き無効化
