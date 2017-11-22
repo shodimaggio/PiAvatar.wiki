@@ -85,7 +85,7 @@ PiAvatar アプリは、
     * `$ sudo mv /home/pi/sshd_config.new /etc/ssh/sshd_config`
     * `$ echo -e "\\ni2c-bcm2708\\ni2c-dev" | sudo tee -a /etc/modules`
     * `$ echo -e "\\nbcm2835-v4l2\\ni2c-dev" | sudo tee -a /etc/modules`
-1. WiringPiをインストール
+1. [WiringPi](http://wiringpi.com/)をインストール
     * `$ sudo mkdir -p /opt/wiringPi`
     * `$ sudo chown pi /opt/wiringPi`
     * `$ git clone git://git.drogon.net/wiringPi /opt/wiringPi`
@@ -102,7 +102,8 @@ PiAvatar アプリは、
     * `$ swig2.0 -python wiringpi.i`
     * `$ sudo python setup.py install`
     * `$ sudo python3 setup.py install`
-1. PIGPIO，ROS Kineticをインストール
+1. [PIGPIO](http://abyz.me.uk/rpi/pigpio/index.html)をインストール
+1. ROS Kineticをインストール
 
 ### 参考資料
 Raspberry Pi Zero/Zero WのWi-Fi設定等については以下を参考にしてください。
