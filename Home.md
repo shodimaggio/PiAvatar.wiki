@@ -118,7 +118,12 @@ PiAvatar アプリは、
    * ROS-Comm(Bare Bones)の設定
         * `$ rosinstall_generator ros_comm --rosdistro kinetic --deps --wet-only --tar > kinetic-ros_comm-wet.rosinstall`
         * `$ wstool init -j8 src kinetic-ros_comm-wet.rosinstall`
-
+    * 依存の解消
+        * `$ rosdep install --from-paths src --ignore-src --rosdistro kinetic -y`
+    * catkin_make_isolated の呼出し
+        * `./src/catkin/bin/catkin_make_isolated  --install-space /opt/ros/kinetic --install -DCMAKE_BUILD_TYPE=Release
+`
+    * 
 ### 参考資料
 Raspberry Pi Zero/Zero WのWi-Fi設定等については以下を参考にしてください。
 
