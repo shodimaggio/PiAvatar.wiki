@@ -55,6 +55,7 @@ PiAvatar アプリは、
 1. ファームウェア更新の手前で作業をキャンセル
 1. Raspberry Pi Zero/Zero W ファームウェアセットアップ
     * Raspbian ([Jessie-lite](http://ftp.jaist.ac.jp/pub/raspberrypi/raspbian_lite/images/raspbian_lite-2017-07-05/))イメージをmicroSDに書込み
+    * [Raspbian Installation Guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 1. SSH有効化
     * `$ sudo touch /boot/ssh`
 1. Wi-Fi接続
