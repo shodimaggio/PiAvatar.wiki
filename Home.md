@@ -47,9 +47,9 @@ PiAvatar アプリは、
 
 ## Raspberry Pi Zero/Zero W ファームウェアセットアップ
 
-- [**RasPi Zero W が正式にサポートされました！**](https://www.mathworks.com/help/supportpkg/raspberrypi/ug/connect-raspberry-pi-zero-w-to-an-ethernet-network-over-usb.html)
+- [**MATLAB R2018a よりRasPi Zero W が正式にサポートされました！**](https://www.mathworks.com/help/supportpkg/raspberrypi/ug/connect-raspberry-pi-zero-w-to-an-ethernet-network-over-usb.html)
 
-### MATLAB/Simulinkセットアップ手順概要
+### MATLAB/Simulinkセットアップ手順概要より ※MATLAB R2017a/b
 1. MATLAB(R2017a/b)ハードウェアサポートパッケージセットアップ 
 1. インストーラーを起動
     * `≫ supportPackageInstaller”`
