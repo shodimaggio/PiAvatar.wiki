@@ -4,7 +4,7 @@
 
 ![Tab](https://raw.githubusercontent.com/wiki/shodimaggio/PiAvatar/images/tab02.png)
 
-![Tab](https://raw.githubusercontent.com/wiki/shodimaggio/PiAvatar/images/tab03.pngg)
+![Tab](https://raw.githubusercontent.com/wiki/shodimaggio/PiAvatar/images/tab03.png)
 
 ![Fig](https://raw.githubusercontent.com/wiki/shodimaggio/PiAvatar/images/fig05.png)
 
