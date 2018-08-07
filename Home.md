@@ -15,7 +15,7 @@ PiAvatar 機体は、
 
 から構成される手のひらサイズの小型ロボットです。
 
-回路図については以下の記事を参考にしてください。
+回路図については[こちら](https://github.com/shodimaggio/PiAvatar/wiki/Hardware)か以下の記事を参考にしてください。
 
 - [20cm以下の床下をらくらく点検!　 Piカメラ偵察ローバ，村松 正吾，CQ出版社，トランジスタ技術，Vol.53，No.12， pp.49-66，2016年12月](http://shop.cqpub.co.jp/hanbai/books/MTR/MTR201612.html)
 
