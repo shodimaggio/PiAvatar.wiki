@@ -28,4 +28,4 @@
 
 ![Fig](https://raw.githubusercontent.com/wiki/shodimaggio/PiAvatar/images/fig19.png)
 
-![Fig](https://raw.githubusercontent.com/wiki/shodimaggio/PiAvatar/images/figa2.pngg)
+![Fig](https://raw.githubusercontent.com/wiki/shodimaggio/PiAvatar/images/figa2.png)
